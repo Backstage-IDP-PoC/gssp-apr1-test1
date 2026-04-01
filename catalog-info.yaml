@@ -13,15 +13,6 @@ metadata:
     backstage.io/kubernetes-id: gssp-apr1-test1
     backstage.io/kubernetes-namespace: default
 
-      links:
-    - url: http://35.208.92.122:8080/job/{{app_name}}/build
-      title: Trigger Build
-      icon: build
-
-    - url: https://35.184.124.65/applications/{{app_name}}
-      title: Open ArgoCD
-      icon: dashboard
-
 spec:
   type: service
   owner: development
